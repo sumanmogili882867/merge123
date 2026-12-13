@@ -9,7 +9,6 @@ def add_student(name, marks):
 
 def view_students():
     if not students:
-        print("No uman tudents found")
         return
 
     for student in students:
